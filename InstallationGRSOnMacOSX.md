@@ -59,7 +59,7 @@ Or just open a new tab or close and restart your terminal.
 
 You are now ready to install GRS.
 
-{{include(InstallationGRS)}}
+[[Installation GRS|InstallationGRS]]
 
 ## ScreenCast
 
