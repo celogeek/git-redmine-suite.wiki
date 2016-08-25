@@ -2,7 +2,7 @@
 
 First of all, you need to have a full installation of Redmine. The latest version is better.
 
-Follow the official guide for that : "RedmineInstall": [[Home]]
+Follow the official guide for that : [[Redmine Install|http://www.redmine.org/projects/redmine/wiki/RedmineInstall]]
 
 ## Patch for GRS
 
