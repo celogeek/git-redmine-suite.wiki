@@ -1,4 +1,4 @@
-h1. Installation Grs on desktop
+# Installation Grs on desktop
 
 The installation should work in most case. I will show you 2 installations type. One for Mac OS X, and one for Ubuntu.
 
