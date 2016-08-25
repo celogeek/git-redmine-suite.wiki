@@ -14,10 +14,6 @@ The status of your redmine will be automatically change.
 This tools ease the tracking of the issue on a project. It force to have a ticket for each task, track the time the developer use on a task. 
 The manager can easily see what happen on the project without any constraint for the developer.
 
-## Changes
-
-You can check the changes here : "Changes of GRS":https://tasks.celogeek.com/projects/git-redmine-suite/repository/revisions/master/entry/Changes
-
 ## Setup
 
  * [[InstallationRedmineWithGrsSupport|Installation of redmine with GRS support]]
