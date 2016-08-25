@@ -16,20 +16,20 @@ The manager can easily see what happen on the project without any constraint for
 
 ## Setup
 
- * [[InstallationRedmineWithGrsSupport|Installation of redmine with GRS support]]
- * [[RequiredBranches|Required branches for GRS]]
- * [[SetupPermissionsOnGitServer|Setup permissions on the git server]]
- * [[InstallationGrsOnDesktop|Installation of GRS on the desktop]]
- * [[ManualSetupGRS|Manual Setup GRS]]
- * [[AutomaticSetupGrs|Automatic Setup GRS]]
+ * [[Installation of redmine with GRS support|InstallationRedmineWithGrsSupport]]
+ * [[Required branches for GRS|RequiredBranches]]
+ * [[Setup permissions on the git server|SetupPermissionsOnGitServer]]
+ * [[Installation of GRS on the desktop|InstallationGrsOnDesktop]]
+ * [[Manual Setup GRS|ManualSetupGRS]]
+ * [[Automatic Setup GRS|AutomaticSetupGrs]]
 
 ## Guide
 
- * [[GuideOfDevelopers|The developers' guide]]
- * [[GuideOfReviewers|The reviewers' guide]]
- * [[GuideOfReleasers|The releasers' guide]]
+ * [[The developers' guide|GuideOfDevelopers]]
+ * [[The reviewers' guide|GuideOfReviewers]]
+ * [[The releasers' guide|GuideOfReleasers]]
 
 ## Process
 
- * [[CompleteProcess|Complete process from task to release with git and redmine]]
+ * [[Complete process from task to release with git and redmine|CompleteProcess]]
 
