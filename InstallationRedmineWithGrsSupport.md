@@ -61,4 +61,4 @@ Open your project Settings, and check the 3 Custom Fields.
 
 Your redmine is now fully configured, you can now install GRS on the desktops.
 
-Go to [[InstallationGrsOnDesktop|Installation of GRS on the desktop]]
+Go to [[Installation of GRS on the desktop|InstallationGrsOnDesktop]]
