@@ -1,6 +1,6 @@
-h1. Git Redmine Suite
+# Git Redmine Suite
 
-h2. Description
+## Description
 
 Git Redmine Suite, aka GRS, is a git command tools suite to link  your git and your redmine together. This allow you thought command line to :
 
@@ -14,11 +14,11 @@ The status of your redmine will be automatically change.
 This tools ease the tracking of the issue on a project. It force to have a ticket for each task, track the time the developer use on a task. 
 The manager can easily see what happen on the project without any constraint for the developer.
 
-h2. Changes
+## Changes
 
 You can check the changes here : "Changes of GRS":https://tasks.celogeek.com/projects/git-redmine-suite/repository/revisions/master/entry/Changes
 
-h2. Setup
+## Setup
 
  * [[InstallationRedmineWithGrsSupport|Installation of redmine with GRS support]]
  * [[RequiredBranches|Required branches for GRS]]
@@ -27,14 +27,13 @@ h2. Setup
  * [[ManualSetupGRS|Manual Setup GRS]]
  * [[AutomaticSetupGrs|Automatic Setup GRS]]
 
-h2. Guide
+## Guide
 
  * [[GuideOfDevelopers|The developers' guide]]
  * [[GuideOfReviewers|The reviewers' guide]]
  * [[GuideOfReleasers|The releasers' guide]]
 
-h2. Process
+## Process
 
  * [[CompleteProcess|Complete process from task to release with git and redmine]]
 
-p=. !https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG_global.gif!:https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZTKTEB95GB8SJ
