@@ -109,7 +109,7 @@ You can also configure the color :
 
 It use ansi code, just the part without the escape.
 
-See here for more ainsi code : "Ansi Code Color":http://pueblo.sourceforge.net/doc/manual/ansi_color_codes.html
+See here for more ainsi code : [[Ansi Code Color|http://pueblo.sourceforge.net/doc/manual/ansi_color_codes.html]]
 
 ### Diff URL
 
